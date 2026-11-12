@@ -1,2 +1,2 @@
 # exercicios-python
-Some exercises i did for a college activitie
+Exercícios de Python feitos para atividades da faculdade (FIAP).
